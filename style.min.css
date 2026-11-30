@@ -204,3 +204,65 @@ h2.in::after{width:64px}
 dialog[open]{animation:dlg .35s}
 @keyframes dlg{from{opacity:0;transform:translateY(30px) scale(.97)}}
 @media(max-width:900px){.hero::before,.hero::after{width:260px;height:260px}}
+
+/* ===== HERO SHOWCASE SLIDER ===== */
+.hero-in>*{min-width:0}
+.showcase{animation:float 6s ease-in-out infinite,pop .9s .3s both}
+.showcase .ledger{animation:none;height:100%;display:flex;flex-direction:column}
+.slides{position:relative;height:390px}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateX(50px) scale(.97);transition:opacity .6s,transform .6s,visibility .6s}
+.slide.before{transform:translateX(-50px) scale(.97)}
+.slide.on{opacity:1;visibility:visible;transform:none}
+.ledger-note{margin-top:auto}
+.ctrl{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:22px}
+.arr{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.arr:hover{background:var(--amber);color:var(--ink);border-color:var(--amber);transform:scale(1.1)}
+.dots{display:flex;gap:8px}
+.dot{width:34px;height:6px;border-radius:3px;border:0;background:rgba(255,255,255,.2);position:relative;overflow:hidden;cursor:pointer}
+.dot i{position:absolute;inset:0;width:0;background:var(--amber)}
+.dot.done i{width:100%}
+.dot.on i{animation:fillbar 5.5s linear forwards}
+.showcase:hover .dot.on i{animation-play-state:paused}
+@keyframes fillbar{to{width:100%}}
+.cap{margin-left:auto;font-size:14px;color:#9fb0c8}
+
+/* slide 2: admin panel */
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:16px 16px 8px}
+.kpis div{background:#0f1f33;border:1px solid #1c2f48;border-radius:8px;padding:10px 12px}
+.kpis small{display:block;color:#7f93b0;font-size:12px}
+.kpis b{font:600 22px var(--head);color:#fff}
+.chart{display:flex;align-items:flex-end;gap:10px;height:150px;padding:14px 18px 0;margin-bottom:10px}
+.chart i{flex:1;height:var(--h);border-radius:5px 5px 0 0;background:linear-gradient(var(--blue),#1d3f9a);transform-origin:bottom}
+.chart i:last-child{background:linear-gradient(var(--amber),#d98a00)}
+.slide.on .chart i{animation:grow .9s both}
+.chart i:nth-child(2){animation-delay:.08s!important}.chart i:nth-child(3){animation-delay:.16s!important}.chart i:nth-child(4){animation-delay:.24s!important}
+.chart i:nth-child(5){animation-delay:.32s!important}.chart i:nth-child(6){animation-delay:.4s!important}.chart i:nth-child(7){animation-delay:.48s!important}
+@keyframes grow{from{transform:scaleY(0)}}
+
+/* slide 3: funnel */
+.funnel{padding:20px 18px 8px;display:grid;gap:12px}
+.funnel div{width:var(--w);min-width:170px;display:flex;justify-content:space-between;padding:12px 14px;border-radius:6px;color:#fff;font-size:14px;background:linear-gradient(90deg,var(--blue),#5b8bff)}
+.funnel div:nth-child(3){background:linear-gradient(90deg,var(--green),#4fe0a6);color:#06281c}
+.slide.on .funnel div{animation:wipe 1s both}
+.slide.on .funnel div:nth-child(2){animation-delay:.25s}.slide.on .funnel div:nth-child(3){animation-delay:.5s}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px}
+
+/* slide 4: SEO */
+@property --p{syntax:'<number>';inherits:false;initial-value:92}
+.seo{display:flex;align-items:center;gap:26px;padding:24px 20px}
+.ring{--p:92;flex:none;width:130px;height:130px;border-radius:50%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;background:conic-gradient(var(--green) calc(var(--p)*1%),#1c2f48 0)}
+.ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#0a1422}
+.ring b,.ring small{position:relative}
+.ring b{font:600 34px var(--head);line-height:1}.ring small{color:#7f93b0;font-size:12px}
+.slide.on .ring{animation:fill 1.4s both}
+@keyframes fill{from{--p:0}}
+.checks li{position:relative;padding-left:24px;margin:8px 0;color:#dbe6f6;font-size:14.5px}
+.checks li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.slide.on .checks li{animation:rise .5s both}
+.checks li:nth-child(1){animation-delay:.2s!important}.checks li:nth-child(2){animation-delay:.4s!important}.checks li:nth-child(3){animation-delay:.6s!important}
+.checks li:nth-child(4){animation-delay:.8s!important}.checks li:nth-child(5){animation-delay:1s!important}
+@media(max-width:560px){
+  .slides{height:410px}.ledger table{font-size:12px}.ledger td,.ledger th{padding:9px 8px}
+  .cap{flex-basis:100%;margin-left:0}.seo{flex-direction:column;align-items:flex-start}
+}
