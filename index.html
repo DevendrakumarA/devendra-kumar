@@ -45,7 +45,7 @@
       <p class="hello">Hello, I’m</p>
       <h1>Devendra Kumar</h1>
       <p class="role">I build <span class="typing"></span></p>
-      <p class="lead">Full Stack Web Developer with 2.5+ years of experience building scalable web apps and business systems with PHP, Laravel, Angular, WordPress and MySQL. Currently building ERP software at TIB Retail, Greater Noida.</p>
+      <p class="lead">Full Stack Web Developer with 2.5+ years of experience building scalable web apps and business systems with PHP, Laravel, Angular, WordPress and MySQL. Currently building ERP software in Greater Noida.</p>
       <div class="cta">
         <a class="btn" href="#contact">Hire me</a>
         <a class="btn ghost" href="resume/Devendra Kumar-8630892345.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -57,8 +57,10 @@
       </ul>
     </div>
 
-    <aside class="ledger" aria-label="Sample of the TIB Inventory ERP stock ledger">
-      <div class="ledger-bar"><span></span><span></span><span></span><em>TIB Inventory ERP · Stock ledger</em></div>
+    <div class="showcase" id="showcase" role="region" aria-roledescription="carousel" aria-label="Featured work">
+      <div class="slides">
+        <div class="slide on" data-title="Inventory &amp; manufacturing ERP"><div class="ledger">
+      <div class="ledger-bar"><span></span><span></span><span></span><em>Inventory ERP · Stock ledger</em></div>
       <table>
         <thead><tr><th>Document</th><th>Item</th><th>Qty</th><th>Status</th></tr></thead>
         <tbody>
@@ -70,7 +72,33 @@
         </tbody>
       </table>
       <p class="ledger-note">Sample data. Purchase orders, GRN, BOM/BOQ, material issue and return, all under role-based permissions.</p>
-    </aside>
+    </div></div>
+        <div class="slide" data-title="Angular admin panels with REST APIs"><div class="ledger">
+          <div class="ledger-bar"><span></span><span></span><span></span><em>Publisher admin panel · Campaigns</em></div>
+          <div class="kpis"><div><small>Clicks</small><b>48.2k</b></div><div><small>Conversions</small><b>3,914</b></div><div><small>Revenue</small><b>₹2.4L</b></div></div>
+          <div class="chart" aria-hidden="true"><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:50%"></i><i style="--h:74%"></i><i style="--h:66%"></i><i style="--h:88%"></i><i style="--h:100%"></i></div>
+          <p class="ledger-note">Sample data. Campaign management, reporting and a role-based super admin.</p>
+        </div></div>
+        <div class="slide" data-title="Landing pages with ad conversion tracking"><div class="ledger">
+          <div class="ledger-bar"><span></span><span></span><span></span><em>Landing page · Conversion funnel</em></div>
+          <div class="funnel"><div style="--w:100%"><span>Visits</span><b>12,480</b></div><div style="--w:62%"><span>Leads</span><b>2,310</b></div><div style="--w:36%"><span>Conversions</span><b>864</b></div></div>
+          <p class="tags"><i class="s ok">Google Ads tracking</i><i class="s plan">Meta pixel</i><i class="s warn">Conversion events</i></p>
+          <p class="ledger-note">Sample data. 100+ landing pages with Google Ads and Meta Ads tracking.</p>
+        </div></div>
+        <div class="slide" data-title="Websites with technical SEO"><div class="ledger">
+          <div class="ledger-bar"><span></span><span></span><span></span><em>Technical SEO audit</em></div>
+          <div class="seo"><div class="ring"><b>92</b><small>SEO score</small></div>
+            <ul class="checks"><li>Meta titles &amp; descriptions</li><li>XML sitemap &amp; robots</li><li>Schema markup</li><li>Core Web Vitals</li><li>Internal linking</li></ul></div>
+          <p class="ledger-note">Sample data. 20+ production websites on WordPress, PHP and Laravel.</p>
+        </div></div>
+      </div>
+      <div class="ctrl">
+        <button class="arr" id="prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <div class="dots" id="dots"></div>
+        <button class="arr" id="next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        <p class="cap" id="cap" aria-live="polite"></p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -80,7 +108,7 @@
     <div>
       <h2>About me</h2>
       <p>I’m a Full Stack Web Developer who has shipped 20+ production websites and 100+ landing pages with Google Ads conversion tracking, built Angular publisher and super admin panels from scratch with REST API integration, and developed a Laravel-based Inventory / Manufacturing ERP.</p>
-      <p>At TIB Retail Pvt. Ltd, Greater Noida, I build the company’s ERP and manage its website and SEO. I’m strong in role-based access control, reusable component design, database-driven applications and technical SEO.</p>
+      <p>In my current role in Greater Noida, I build the company’s ERP and manage its website and SEO. I’m strong in role-based access control, reusable component design, database-driven applications and technical SEO.</p>
       <div class="services">
         <div><i class="fas fa-laptop-code"></i><h3>Web development</h3><p>Responsive, fast websites and full-stack web apps.</p></div>
         <div><i class="fas fa-cubes"></i><h3>Application development</h3><p>ERP and inventory systems, admin panels and campaign platforms with REST APIs.</p></div>
@@ -110,8 +138,8 @@
 
     <article class="featured">
       <div>
-        <h3>TIB Inventory / Manufacturing ERP</h3>
-        <p>End-to-end ERP for procurement, stores and production material flow at TIB Retail.</p>
+        <h3>Inventory / Manufacturing ERP</h3>
+        <p>End-to-end ERP for procurement, stores and production material flow.</p>
         <ul>
           <li>Item master, stock tracking and movement across inward, issue and return</li>
           <li>Purchase orders and GRN processing against orders</li>
@@ -125,7 +153,7 @@
 
     <div class="grid">
       <article class="card"><h3>Angular Publisher &amp; Super Admin Panels</h3><p>Publisher panel built from scratch (campaign management and reporting) and a super admin panel with role-based access. Reusable components cut frontend time by ~30%.</p><p class="tech">Angular · REST APIs · RBAC</p></article>
-      <article class="card"><h3>Advertiser &amp; Publisher Platform</h3><p>Campaign and offer creation platform connecting advertisers and publishers, built at Ads Ever Media.</p><p class="tech">Angular · REST APIs</p></article>
+      <article class="card"><h3>Advertiser &amp; Publisher Platform</h3><p>Campaign and offer creation platform connecting advertisers and publishers.</p><p class="tech">Angular · REST APIs</p></article>
       <article class="card"><h3>TIBRetail.com</h3><p>Company website in WordPress with Elementor Pro, a redesigned About page and a full on-page and technical SEO audit.</p><p class="tech">WordPress · Elementor Pro · SEO</p><a class="link" href="https://tibretail.com" target="_blank" rel="noopener">Visit website</a></article>
       <article class="card"><h3>100+ Landing Pages</h3><p>High-converting pages with Google Ads conversion tracking and Meta Ads pixels for advertiser campaigns.</p><p class="tech">HTML5 · CSS3 · JavaScript · WordPress</p></article>
       <article class="card"><h3>Laravel E-commerce</h3><p>Self-project with product catalog, cart and order management on Laravel MVC.</p><p class="tech">Laravel · MySQL</p></article>
@@ -141,18 +169,18 @@
   <div class="wrap">
     <h2>Experience</h2>
     <ol class="timeline">
-      <li><time>25 Jun 2026 – Present</time><h3>Full Stack Web Developer, TIB Retail Pvt. Ltd</h3><p class="where">Kasna, Greater Noida</p>
-        <ul><li>Developed the TIB Inventory / Manufacturing ERP in Laravel 13: stock, purchase orders, GRN, BOM/BOQ, material planning, material issue/return and role-based permissions.</li>
+      <li><time>25 Jun 2026 – Present</time><h3>Full Stack Web Developer</h3><p class="where">Greater Noida · Retail &amp; manufacturing company</p>
+        <ul><li>Developed an Inventory / Manufacturing ERP in Laravel 13: stock, purchase orders, GRN, BOM/BOQ, material planning, material issue/return and role-based permissions.</li>
         <li>Built and maintained tibretail.com in WordPress with Elementor Pro, including a redesigned About page.</li>
         <li>Ran a full on-page and technical SEO audit and planned which pages and posts to add, update or delete.</li></ul></li>
-      <li><time>Aug 2024 – Jun 2026</time><h3>Full Stack Web Developer, Ads Ever Media</h3><p class="where">Noida, UP</p>
+      <li><time>Aug 2024 – Jun 2026</time><h3>Full Stack Web Developer</h3><p class="where">Noida, UP · Digital advertising company</p>
         <ul><li>Delivered 20+ production websites and 100+ landing pages using WordPress, PHP and Laravel with Google Ads conversion tracking and Meta Ads pixels.</li>
         <li>Built the Angular Publisher Admin Panel from scratch with full REST API integration; independently developed the Super Admin panel with role-based access.</li>
         <li>Created reusable Angular components, reducing frontend development time by ~30%.</li>
         <li>Developed an Advertiser &amp; Publisher campaign/offer platform and managed SEO, Meta Ads and Google Ads campaigns.</li></ul></li>
-      <li><time>May 2024 – Jul 2024</time><h3>PHP Developer, Fiducia Solutions</h3><p class="where">Noida, UP</p>
+      <li><time>May 2024 – Jul 2024</time><h3>PHP Developer</h3><p class="where">Noida, UP · IT solutions company</p>
         <ul><li>Developed PHP/MySQL web applications with responsive Bootstrap front-ends.</li><li>Resolved bugs and improved stability across live modules.</li></ul></li>
-      <li><time>Jan 2023 – Apr 2023</time><h3>Web Developer (Intern), The Planet Retail</h3><p class="where">Noida, UP</p>
+      <li><time>Jan 2023 – Apr 2023</time><h3>Web Developer (Intern)</h3><p class="where">Noida, UP · Retail company</p>
         <ul><li>Built and maintained eva2z.in and theplanetretail.com using PHP, WordPress and MySQL.</li><li>Developed mobile-responsive pages; contributed to bug fixes and performance optimization.</li></ul></li>
     </ol>
     <div class="edu">
@@ -217,7 +245,7 @@
 </footer>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Devendra Kumar","url":"https://devendra-kumar1.vercel.app/","image":"https://devendra-kumar1.vercel.app/images/dev-2.jpg","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"TIB Retail Pvt. Ltd"},"sameAs":["https://github.com/DevendraKumar123","https://www.linkedin.com/in/devendra-kumar-59775a174"],"knowsAbout":["PHP","Laravel","Angular","WordPress","JavaScript","MySQL","REST API","ERP Development","Technical SEO"]}
+{"@context":"https://schema.org","@type":"Person","name":"Devendra Kumar","url":"https://devendra-kumar1.vercel.app/","image":"https://devendra-kumar1.vercel.app/images/dev-2.jpg","jobTitle":"Full Stack Web Developer","sameAs":["https://github.com/DevendraKumar123","https://www.linkedin.com/in/devendra-kumar-59775a174"],"knowsAbout":["PHP","Laravel","Angular","WordPress","JavaScript","MySQL","REST API","ERP Development","Technical SEO"]}
 </script>
 <script src="script.min.js"></script>
 </body>
