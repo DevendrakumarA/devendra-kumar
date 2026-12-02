@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Devendra Kumar | Full Stack Web Developer – PHP, Laravel & Angular</title>
 <link rel="icon" type="image/png" href="favicon.jpg">
-<meta name="theme-color" content="#0e1b2c">
+<meta name="theme-color" content="#f4f1ea">
 <meta name="description" content="Devendra Kumar - Full Stack Web Developer (2.5+ years) specializing in PHP, Laravel, Angular, WordPress and MySQL. Built ERP systems, Angular admin panels, 20+ websites and 100+ landing pages.">
 <meta name="keywords" content="Full Stack Web Developer, PHP Developer, Laravel Developer, Angular Developer, WordPress Developer, ERP Developer, Noida">
 <meta name="author" content="Devendra Kumar">
@@ -19,7 +19,7 @@
 <meta name="google-adsense-account" content="ca-pub-8600493443783584">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
 <link rel="stylesheet" href="style.min.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8600493443783584" crossorigin="anonymous"></script>
@@ -28,12 +28,11 @@
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="./">Devendra Kumar</a>
+    <a class="logo" href="./">Devendra Kumar<i>.</i></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
     <nav class="menu" id="menu">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
-      <a href="#experience">Experience</a><a href="#contact">Contact</a>
-      <a class="btn small" href="resume/Devendra Kumar-8630892345.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a href="#about">About</a><a href="#work">Work</a><a href="#apps">Software</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a class="pill" href="resume/Devendra Kumar-8630892345.pdf" target="_blank" rel="noopener">Résumé ↓</a>
     </nav>
   </div>
 </header>
@@ -41,208 +40,147 @@
 <main>
 <section class="hero" id="home">
   <div class="wrap hero-in">
-    <div class="hero-text">
-      <p class="hello">Hello, I’m</p>
-      <h1>Devendra Kumar</h1>
-      <p class="role">I build <span class="typing"></span></p>
-      <p class="lead">Full Stack Web Developer with 2.5+ years of experience building scalable web apps and business systems with PHP, Laravel, Angular, WordPress and MySQL. Currently building ERP software in Greater Noida.</p>
-      <div class="cta">
-        <a class="btn" href="#contact">Hire me</a>
-        <a class="btn ghost" href="resume/Devendra Kumar-8630892345.pdf" target="_blank" rel="noopener">Download CV</a>
-      </div>
-      <ul class="stats">
-        <li><b>20+</b> websites delivered</li>
-        <li><b>100+</b> landing pages</li>
-        <li><b>2.5+</b> years experience</li>
-      </ul>
+    <div>
+      <p class="eyebrow"><b>●</b> Full Stack Web Developer · Noida, India</p>
+      <h1>I build websites, admin panels &amp; <mark>business software.</mark></h1>
+      <p class="sub">Hi, I’m Devendra. For 2.5+ years I’ve been turning ideas into working products with PHP, Laravel, Angular, WordPress and MySQL, from landing pages that track every ad click to an ERP that runs a factory’s stores.</p>
+      <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Hire me</a></div>
+      <div class="facts"><div><b data-count="20">20+</b><span>websites live</span></div><div><b data-count="100">100+</b><span>landing pages</span></div><div><b data-count="2.5">2.5+</b><span>years building</span></div></div>
     </div>
-
-    <div class="showcase" id="showcase" role="region" aria-roledescription="carousel" aria-label="Featured work">
-      <div class="slides">
-        <div class="slide on" data-title="Inventory &amp; manufacturing ERP"><div class="ledger">
-      <div class="ledger-bar"><span></span><span></span><span></span><em>Inventory ERP · Stock ledger</em></div>
-      <table>
-        <thead><tr><th>Document</th><th>Item</th><th>Qty</th><th>Status</th></tr></thead>
-        <tbody>
-          <tr><td>PO-1042</td><td>MS Angle 40mm</td><td>250</td><td><i class="s ok">Ordered</i></td></tr>
-          <tr><td>GRN-0317</td><td>Plywood 18mm</td><td>120</td><td><i class="s ok">Received</i></td></tr>
-          <tr><td>BOM-0088</td><td>Display Counter</td><td>14 items</td><td><i class="s plan">Planned</i></td></tr>
-          <tr><td>ISS-0561</td><td>LED Strip 5m</td><td>40</td><td><i class="s warn">Issued</i></td></tr>
-          <tr><td>RET-0044</td><td>Hinge Set</td><td>12</td><td><i class="s ok">Returned</i></td></tr>
-        </tbody>
-      </table>
-      <p class="ledger-note">Sample data. Purchase orders, GRN, BOM/BOQ, material issue and return, all under role-based permissions.</p>
-    </div></div>
-        <div class="slide" data-title="Angular admin panels with REST APIs"><div class="ledger">
-          <div class="ledger-bar"><span></span><span></span><span></span><em>Publisher admin panel · Campaigns</em></div>
-          <div class="kpis"><div><small>Clicks</small><b>48.2k</b></div><div><small>Conversions</small><b>3,914</b></div><div><small>Revenue</small><b>₹2.4L</b></div></div>
-          <div class="chart" aria-hidden="true"><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:50%"></i><i style="--h:74%"></i><i style="--h:66%"></i><i style="--h:88%"></i><i style="--h:100%"></i></div>
-          <p class="ledger-note">Sample data. Campaign management, reporting and a role-based super admin.</p>
-        </div></div>
-        <div class="slide" data-title="Landing pages with ad conversion tracking"><div class="ledger">
-          <div class="ledger-bar"><span></span><span></span><span></span><em>Landing page · Conversion funnel</em></div>
-          <div class="funnel"><div style="--w:100%"><span>Visits</span><b>12,480</b></div><div style="--w:62%"><span>Leads</span><b>2,310</b></div><div style="--w:36%"><span>Conversions</span><b>864</b></div></div>
-          <p class="tags"><i class="s ok">Google Ads tracking</i><i class="s plan">Meta pixel</i><i class="s warn">Conversion events</i></p>
-          <p class="ledger-note">Sample data. 100+ landing pages with Google Ads and Meta Ads tracking.</p>
-        </div></div>
-        <div class="slide" data-title="Websites with technical SEO"><div class="ledger">
-          <div class="ledger-bar"><span></span><span></span><span></span><em>Technical SEO audit</em></div>
-          <div class="seo"><div class="ring"><b>92</b><small>SEO score</small></div>
-            <ul class="checks"><li>Meta titles &amp; descriptions</li><li>XML sitemap &amp; robots</li><li>Schema markup</li><li>Core Web Vitals</li><li>Internal linking</li></ul></div>
-          <p class="ledger-note">Sample data. 20+ production websites on WordPress, PHP and Laravel.</p>
-        </div></div>
+    <div class="showcase" id="showcase" role="region" aria-roledescription="carousel" aria-label="Featured websites">
+      <div class="sticker">20+ sites shipped</div>
+      <div class="frame">
+        <div class="fbar"><i></i><i></i><i></i><span class="addr" id="addr"></span></div>
+        <div class="view">
+<figure class="slide on" data-title="tibretail.com" data-url="https://tibretail.com/" data-l="T"><img src="https://image.thum.io/get/width/900/crop/1100/https://tibretail.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftibretail.com%2F?w=900&h=1100" alt="tibretail.com website screenshot" width="900" height="619"></figure>
+<figure class="slide" data-title="adsever.in" data-url="https://www.adsever.in/" data-l="A"><img src="https://image.thum.io/get/width/900/crop/1100/https://www.adsever.in/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.adsever.in%2F?w=900&h=1100" alt="adsever.in website screenshot" width="900" height="619"></figure>
+<figure class="slide" data-title="grootmobi.com" data-url="https://grootmobi.com/" data-l="G"><img src="https://image.thum.io/get/width/900/crop/1100/https://grootmobi.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fgrootmobi.com%2F?w=900&h=1100" alt="grootmobi.com website screenshot" width="900" height="619"></figure>
+<figure class="slide" data-title="pantherads.mobi" data-url="https://pantherads.mobi/" data-l="P"><img src="https://image.thum.io/get/width/900/crop/1100/https://pantherads.mobi/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fpantherads.mobi%2F?w=900&h=1100" alt="pantherads.mobi website screenshot" width="900" height="619"></figure>
+<figure class="slide" data-title="roofestimate.pro" data-url="https://roofestimate.pro/" data-l="R"><img src="https://image.thum.io/get/width/900/crop/1100/https://roofestimate.pro/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Froofestimate.pro%2F?w=900&h=1100" alt="roofestimate.pro website screenshot" width="900" height="619"></figure>
+        </div>
       </div>
       <div class="ctrl">
-        <button class="arr" id="prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="arr" id="prev" aria-label="Previous"><i class="fas fa-arrow-left"></i></button>
         <div class="dots" id="dots"></div>
-        <button class="arr" id="next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
-        <p class="cap" id="cap" aria-live="polite"></p>
+        <button class="arr" id="next" aria-label="Next"><i class="fas fa-arrow-right"></i></button>
+        <a class="cap" id="cap" href="#" target="_blank" rel="noopener"></a>
       </div>
     </div>
   </div>
 </section>
+
+<div class="ticker" aria-hidden="true"><div><span>adsever.in</span><span>grootmobi.com</span><span>pantherads.mobi</span><span>andromobi.com</span><span>offerrobo.com</span><span>adsdolfin.com</span><span>clickflux.net</span><span>cost2action.com</span><span>leadworld.agency</span><span>contractorpipelineus.com</span><span>roofestimate.pro</span><span>homeadvisor.cc</span><span>tibretail.com</span><span>crosswayrocks.com</span><span>eva2z.in</span><span>theplanetretail.com</span><span>proffcus.com</span><span>linguaclasses.com</span><span>biogurudev.com</span><span>24x7tt.com</span><span>news-matic.com</span><span>adsever.in</span><span>grootmobi.com</span><span>pantherads.mobi</span><span>andromobi.com</span><span>offerrobo.com</span><span>adsdolfin.com</span><span>clickflux.net</span><span>cost2action.com</span><span>leadworld.agency</span><span>contractorpipelineus.com</span><span>roofestimate.pro</span><span>homeadvisor.cc</span><span>tibretail.com</span><span>crosswayrocks.com</span><span>eva2z.in</span><span>theplanetretail.com</span><span>proffcus.com</span><span>linguaclasses.com</span><span>biogurudev.com</span><span>24x7tt.com</span><span>news-matic.com</span></div></div>
 
 <section class="sec" id="about">
   <div class="wrap about">
-    <img src="images/dev-2.jpg" alt="Devendra Kumar" width="400" height="500">
-    <div>
-      <h2>About me</h2>
+    <img class="me" src="images/dev-2.jpg" alt="Devendra Kumar" width="400" height="500">
+    <div class="rv">
+      <p class="eyebrow"><b>01</b> / About</p>
+      <h2>Code that earns its keep.</h2>
       <p>I’m a Full Stack Web Developer who has shipped 20+ production websites and 100+ landing pages with Google Ads conversion tracking, built Angular publisher and super admin panels from scratch with REST API integration, and developed a Laravel-based Inventory / Manufacturing ERP.</p>
-      <p>In my current role in Greater Noida, I build the company’s ERP and manage its website and SEO. I’m strong in role-based access control, reusable component design, database-driven applications and technical SEO.</p>
-      <div class="services">
-        <div><i class="fas fa-laptop-code"></i><h3>Web development</h3><p>Responsive, fast websites and full-stack web apps.</p></div>
-        <div><i class="fas fa-cubes"></i><h3>Application development</h3><p>ERP and inventory systems, admin panels and campaign platforms with REST APIs.</p></div>
-        <div><i class="fas fa-chart-line"></i><h3>SEO &amp; ads</h3><p>On-page and technical SEO, Google Ads and Meta Ads with proper tracking.</p></div>
-      </div>
+      <p>Right now I build ERP software in Greater Noida and look after the company website and its SEO. I care about clean role-based access, reusable components, fast database-driven pages and technical SEO that actually moves rankings.</p>
+      <dl class="kv"><div><dt>Based in</dt><dd>Noida, Uttar Pradesh</dd></div><div><dt>Main stack</dt><dd>PHP · Laravel · Angular · WordPress · MySQL</dd></div><div><dt>Also does</dt><dd>On-page &amp; technical SEO, Google Ads, Meta Ads</dd></div></dl>
     </div>
   </div>
 </section>
 
-<section class="sec alt" id="skills">
+<section class="sec tint" id="work">
   <div class="wrap">
-    <h2>Skills</h2>
-    <div class="skill-grid">
-      <div><h3>Backend</h3><p class="chips"><b>PHP</b><b>Laravel 13</b><b>REST APIs</b><b>MVC</b><b>RBAC</b></p></div>
-      <div><h3>Frontend</h3><p class="chips"><b>Angular</b><b>JavaScript ES6+</b><b>HTML5</b><b>CSS3</b><b>Bootstrap</b><b>Reusable components</b></p></div>
-      <div><h3>CMS &amp; web</h3><p class="chips"><b>WordPress</b><b>Elementor Pro</b><b>cPanel</b><b>On-page &amp; technical SEO</b><b>Google Ads tracking</b></p></div>
-      <div><h3>Databases</h3><p class="chips"><b>MySQL</b><b>MongoDB (basic)</b></p></div>
-      <div><h3>Tools</h3><p class="chips"><b>Git</b><b>GitHub</b><b>VS Code</b><b>Sublime Text</b><b>Postman</b></p></div>
-      <div><h3>Domain</h3><p class="chips"><b>Inventory</b><b>Purchase orders</b><b>GRN</b><b>BOM/BOQ</b><b>Material planning</b><b>E-commerce</b><b>Meta &amp; Google Ads</b></p></div>
+    <p class="eyebrow rv"><b>02</b> / Websites</p>
+    <h2 class="rv">Sites I’ve built &amp; shipped.</h2>
+    <div class="filters" id="filters"><button class="on" data-f="all">All (21)</button><button data-f="ad">Ad-tech & affiliate</button><button data-f="lead">Lead generation</button><button data-f="biz">Business & retail</button><button data-f="edu">Content & education</button></div>
+    <div class="grid" id="grid">
+<a class="card" data-cat="ad" href="https://www.adsever.in/" target="_blank" rel="noopener"><div class="shot" data-l="A"><img src="https://image.thum.io/get/width/900/crop/1100/https://www.adsever.in/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fwww.adsever.in%2F?w=900&h=1100" alt="adsever.in website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>adsever.in</h3><p>Advertising & publisher platform</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="ad" href="https://grootmobi.com/" target="_blank" rel="noopener"><div class="shot" data-l="G"><img src="https://image.thum.io/get/width/900/crop/1100/https://grootmobi.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fgrootmobi.com%2F?w=900&h=1100" alt="grootmobi.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>grootmobi.com</h3><p>Performance marketing website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="ad" href="https://pantherads.mobi/" target="_blank" rel="noopener"><div class="shot" data-l="P"><img src="https://image.thum.io/get/width/900/crop/1100/https://pantherads.mobi/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fpantherads.mobi%2F?w=900&h=1100" alt="pantherads.mobi website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>pantherads.mobi</h3><p>Mobile advertising platform</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="ad" href="https://andromobi.com/" target="_blank" rel="noopener"><div class="shot" data-l="A"><img src="https://image.thum.io/get/width/900/crop/1100/https://andromobi.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fandromobi.com%2F?w=900&h=1100" alt="andromobi.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>andromobi.com</h3><p>Mobile marketing website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="ad" href="https://offerrobo.com/" target="_blank" rel="noopener"><div class="shot" data-l="O"><img src="https://image.thum.io/get/width/900/crop/1100/https://offerrobo.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fofferrobo.com%2F?w=900&h=1100" alt="offerrobo.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>offerrobo.com</h3><p>Offerwall & campaign platform</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="ad" href="https://adsdolfin.com/" target="_blank" rel="noopener"><div class="shot" data-l="A"><img src="https://image.thum.io/get/width/900/crop/1100/https://adsdolfin.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fadsdolfin.com%2F?w=900&h=1100" alt="adsdolfin.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>adsdolfin.com</h3><p>Affiliate marketing platform</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="ad" href="https://clickflux.net/" target="_blank" rel="noopener"><div class="shot" data-l="C"><img src="https://image.thum.io/get/width/900/crop/1100/https://clickflux.net/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fclickflux.net%2F?w=900&h=1100" alt="clickflux.net website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>clickflux.net</h3><p>Performance marketing website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="ad" href="https://cost2action.com/" target="_blank" rel="noopener"><div class="shot" data-l="C"><img src="https://image.thum.io/get/width/900/crop/1100/https://cost2action.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fcost2action.com%2F?w=900&h=1100" alt="cost2action.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Ad-tech & affiliate</span><h3>cost2action.com</h3><p>CPA marketing platform</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="lead" href="https://leadworld.agency/" target="_blank" rel="noopener"><div class="shot" data-l="L"><img src="https://image.thum.io/get/width/900/crop/1100/https://leadworld.agency/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fleadworld.agency%2F?w=900&h=1100" alt="leadworld.agency website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Lead generation</span><h3>leadworld.agency</h3><p>Lead generation agency</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="lead" href="https://contractorpipelineus.com/" target="_blank" rel="noopener"><div class="shot" data-l="C"><img src="https://image.thum.io/get/width/900/crop/1100/https://contractorpipelineus.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fcontractorpipelineus.com%2F?w=900&h=1100" alt="contractorpipelineus.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Lead generation</span><h3>contractorpipelineus.com</h3><p>Contractor lead generation website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="lead" href="https://roofestimate.pro/" target="_blank" rel="noopener"><div class="shot" data-l="R"><img src="https://image.thum.io/get/width/900/crop/1100/https://roofestimate.pro/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Froofestimate.pro%2F?w=900&h=1100" alt="roofestimate.pro website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Lead generation</span><h3>roofestimate.pro</h3><p>Roofing estimate lead website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="lead" href="http://homeadvisor.cc/" target="_blank" rel="noopener"><div class="shot" data-l="H"><img src="https://image.thum.io/get/width/900/crop/1100/http://homeadvisor.cc/" data-fb="https://s0.wp.com/mshots/v1/http%3A%2F%2Fhomeadvisor.cc%2F?w=900&h=1100" alt="homeadvisor.cc website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Lead generation</span><h3>homeadvisor.cc</h3><p>Home services lead website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="biz" href="https://tibretail.com/" target="_blank" rel="noopener"><div class="shot" data-l="T"><img src="https://image.thum.io/get/width/900/crop/1100/https://tibretail.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftibretail.com%2F?w=900&h=1100" alt="tibretail.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Business & retail</span><h3>tibretail.com</h3><p>Retail interior fit-out website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="biz" href="https://crosswayrocks.com/" target="_blank" rel="noopener"><div class="shot" data-l="C"><img src="https://image.thum.io/get/width/900/crop/1100/https://crosswayrocks.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fcrosswayrocks.com%2F?w=900&h=1100" alt="crosswayrocks.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Business & retail</span><h3>crosswayrocks.com</h3><p>Business website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="biz" href="https://eva2z.in" target="_blank" rel="noopener"><div class="shot" data-l="E"><img src="https://image.thum.io/get/width/900/crop/1100/https://eva2z.in" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Feva2z.in?w=900&h=1100" alt="eva2z.in website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Business & retail</span><h3>eva2z.in</h3><p>E-commerce platform</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="biz" href="https://theplanetretail.com" target="_blank" rel="noopener"><div class="shot" data-l="T"><img src="https://image.thum.io/get/width/900/crop/1100/https://theplanetretail.com" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Ftheplanetretail.com?w=900&h=1100" alt="theplanetretail.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Business & retail</span><h3>theplanetretail.com</h3><p>Business & retail website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="biz" href="http://proffcus.com/" target="_blank" rel="noopener"><div class="shot" data-l="P"><img src="https://image.thum.io/get/width/900/crop/1100/http://proffcus.com/" data-fb="https://s0.wp.com/mshots/v1/http%3A%2F%2Fproffcus.com%2F?w=900&h=1100" alt="proffcus.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Business & retail</span><h3>proffcus.com</h3><p>Business solutions website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="edu" href="https://linguaclasses.com/" target="_blank" rel="noopener"><div class="shot" data-l="L"><img src="https://image.thum.io/get/width/900/crop/1100/https://linguaclasses.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Flinguaclasses.com%2F?w=900&h=1100" alt="linguaclasses.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Content & education</span><h3>linguaclasses.com</h3><p>Language classes website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="edu" href="https://biogurudev.com/" target="_blank" rel="noopener"><div class="shot" data-l="B"><img src="https://image.thum.io/get/width/900/crop/1100/https://biogurudev.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fbiogurudev.com%2F?w=900&h=1100" alt="biogurudev.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Content & education</span><h3>biogurudev.com</h3><p>Education website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="edu" href="https://24x7tt.com" target="_blank" rel="noopener"><div class="shot" data-l="2"><img src="https://image.thum.io/get/width/900/crop/1100/https://24x7tt.com" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2F24x7tt.com?w=900&h=1100" alt="24x7tt.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Content & education</span><h3>24x7tt.com</h3><p>Travel & tourism website</p><span class="go">Visit site &#8599;</span></div></a>
+<a class="card" data-cat="edu" href="https://news-matic.com/" target="_blank" rel="noopener"><div class="shot" data-l="N"><img src="https://image.thum.io/get/width/900/crop/1100/https://news-matic.com/" data-fb="https://s0.wp.com/mshots/v1/https%3A%2F%2Fnews-matic.com%2F?w=900&h=1100" alt="news-matic.com website screenshot" loading="lazy" width="900" height="1100"></div><div class="meta"><span class="tag">Content & education</span><h3>news-matic.com</h3><p>News publishing platform</p><span class="go">Visit site &#8599;</span></div></a>
     </div>
   </div>
 </section>
 
-<section class="sec" id="projects">
+<section class="sec" id="apps">
   <div class="wrap">
-    <h2>Projects</h2>
-
-    <article class="featured">
-      <div>
-        <h3>Inventory / Manufacturing ERP</h3>
-        <p>End-to-end ERP for procurement, stores and production material flow.</p>
-        <ul>
-          <li>Item master, stock tracking and movement across inward, issue and return</li>
-          <li>Purchase orders and GRN processing against orders</li>
-          <li>BOM / BOQ with material requirement planning</li>
-          <li>Controlled material issue to production and return to stock</li>
-          <li>Role-based permissions: each role sees only what it may do</li>
-        </ul>
-      </div>
-      <p class="tech">Laravel 13 · MySQL · REST APIs · JavaScript · Git</p>
-    </article>
-
-    <div class="grid">
-      <article class="card"><h3>Angular Publisher &amp; Super Admin Panels</h3><p>Publisher panel built from scratch (campaign management and reporting) and a super admin panel with role-based access. Reusable components cut frontend time by ~30%.</p><p class="tech">Angular · REST APIs · RBAC</p></article>
-      <article class="card"><h3>Advertiser &amp; Publisher Platform</h3><p>Campaign and offer creation platform connecting advertisers and publishers.</p><p class="tech">Angular · REST APIs</p></article>
-      <article class="card"><h3>TIBRetail.com</h3><p>Company website in WordPress with Elementor Pro, a redesigned About page and a full on-page and technical SEO audit.</p><p class="tech">WordPress · Elementor Pro · SEO</p><a class="link" href="https://tibretail.com" target="_blank" rel="noopener">Visit website</a></article>
-      <article class="card"><h3>100+ Landing Pages</h3><p>High-converting pages with Google Ads conversion tracking and Meta Ads pixels for advertiser campaigns.</p><p class="tech">HTML5 · CSS3 · JavaScript · WordPress</p></article>
-      <article class="card"><h3>Laravel E-commerce</h3><p>Self-project with product catalog, cart and order management on Laravel MVC.</p><p class="tech">Laravel · MySQL</p></article>
-      <article class="card"><h3>24x7tt.com</h3><p>Travel and tourism platform with SEO, dynamic blogs and travel content management.</p><p class="tech">PHP · MySQL</p><a class="link" href="https://24x7tt.com" target="_blank" rel="noopener">Visit website</a></article>
-      <article class="card"><h3>News-Matic.com</h3><p>News publishing platform with category management, blog automation and SEO.</p><p class="tech">PHP · MySQL · SEO</p><a class="link" href="https://news-matic.com/" target="_blank" rel="noopener">Visit website</a></article>
-      <article class="card"><h3>Eva2z.in &amp; ThePlanetRetail.com</h3><p>E-commerce and business websites with custom themes and plugins, built during my internship.</p><p class="tech">WordPress · PHP · MySQL</p><a class="link" href="https://eva2z.in" target="_blank" rel="noopener">Visit Eva2z.in</a></article>
-    </div>
-    <p class="more"><button class="btn ghost dark" id="openDomains">See all 20+ websites</button></p>
-  </div>
-</section>
-
-<section class="sec alt" id="experience">
-  <div class="wrap">
-    <h2>Experience</h2>
-    <ol class="timeline">
-      <li><time>25 Jun 2026 – Present</time><h3>Full Stack Web Developer</h3><p class="where">Greater Noida · Retail &amp; manufacturing company</p>
-        <ul><li>Developed an Inventory / Manufacturing ERP in Laravel 13: stock, purchase orders, GRN, BOM/BOQ, material planning, material issue/return and role-based permissions.</li>
-        <li>Built and maintained tibretail.com in WordPress with Elementor Pro, including a redesigned About page.</li>
-        <li>Ran a full on-page and technical SEO audit and planned which pages and posts to add, update or delete.</li></ul></li>
-      <li><time>Aug 2024 – Jun 2026</time><h3>Full Stack Web Developer</h3><p class="where">Noida, UP · Digital advertising company</p>
-        <ul><li>Delivered 20+ production websites and 100+ landing pages using WordPress, PHP and Laravel with Google Ads conversion tracking and Meta Ads pixels.</li>
-        <li>Built the Angular Publisher Admin Panel from scratch with full REST API integration; independently developed the Super Admin panel with role-based access.</li>
-        <li>Created reusable Angular components, reducing frontend development time by ~30%.</li>
-        <li>Developed an Advertiser &amp; Publisher campaign/offer platform and managed SEO, Meta Ads and Google Ads campaigns.</li></ul></li>
-      <li><time>May 2024 – Jul 2024</time><h3>PHP Developer</h3><p class="where">Noida, UP · IT solutions company</p>
-        <ul><li>Developed PHP/MySQL web applications with responsive Bootstrap front-ends.</li><li>Resolved bugs and improved stability across live modules.</li></ul></li>
-      <li><time>Jan 2023 – Apr 2023</time><h3>Web Developer (Intern)</h3><p class="where">Noida, UP · Retail company</p>
-        <ul><li>Built and maintained eva2z.in and theplanetretail.com using PHP, WordPress and MySQL.</li><li>Developed mobile-responsive pages; contributed to bug fixes and performance optimization.</li></ul></li>
+    <p class="eyebrow rv"><b>03</b> / Software</p>
+    <h2 class="rv">Beyond websites.</h2>
+    <ol class="apps">
+      <li class="rv"><span class="n">01</span><div><h3>Inventory / Manufacturing ERP</h3><p>End-to-end ERP for procurement, stores and production: item master, stock movement, purchase orders and GRN, BOM/BOQ with material planning, material issue and return, and role-based permissions.</p></div><span class="stack">Laravel 13 · MySQL · REST APIs</span></li>
+      <li class="rv"><span class="n">02</span><div><h3>Angular Publisher &amp; Super Admin Panels</h3><p>Publisher panel built from scratch for campaign management and reporting, plus a super admin panel with role-based access. Reusable components cut frontend time by about 30%.</p></div><span class="stack">Angular · REST APIs · RBAC</span></li>
+      <li class="rv"><span class="n">03</span><div><h3>Advertiser &amp; Publisher Platform</h3><p>Campaign and offer creation platform that connects advertisers with publishers.</p></div><span class="stack">Angular · REST APIs</span></li>
+      <li class="rv"><span class="n">04</span><div><h3>100+ Landing Pages</h3><p>High-converting pages with Google Ads conversion tracking and Meta Ads pixels for advertiser campaigns.</p></div><span class="stack">HTML5 · CSS3 · JavaScript · WordPress</span></li>
+      <li class="rv"><span class="n">05</span><div><h3>Laravel E-commerce <em>(self-project)</em></h3><p>Product catalog, cart and order management on Laravel MVC.</p></div><span class="stack">Laravel · MySQL</span></li>
     </ol>
-    <div class="edu">
-      <h3>Education</h3>
-      <p><b>MCA</b>, K.R. Mangalam University, Gurugram · 2021 – 2023</p>
-      <p><b>BCA</b>, Kelvin Institute of Technology, Dehradun · 2018 – 2021</p>
+  </div>
+</section>
+
+<section class="sec tint" id="skills">
+  <div class="wrap">
+    <p class="eyebrow rv"><b>04</b> / Toolbox</p>
+    <h2 class="rv">What I work with.</h2>
+    <div class="tools">
+      <div class="rv"><h3>Backend</h3><p>PHP, Laravel 13, REST API development &amp; integration, MVC, role-based access control</p></div>
+      <div class="rv"><h3>Frontend</h3><p>Angular, JavaScript (ES6+), HTML5, CSS3, Bootstrap, responsive design, reusable components</p></div>
+      <div class="rv"><h3>CMS &amp; web</h3><p>WordPress, Elementor Pro (custom themes &amp; plugins), cPanel, on-page &amp; technical SEO, Google Ads conversion tracking</p></div>
+      <div class="rv"><h3>Data</h3><p>MySQL, MongoDB (basic)</p></div>
+      <div class="rv"><h3>Tools</h3><p>Git, GitHub, VS Code, Sublime Text, Postman</p></div>
+      <div class="rv"><h3>Domain</h3><p>Inventory, purchase orders, GRN, stock, BOM/BOQ, material planning, admin panels, e-commerce, Meta &amp; Google Ads</p></div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="contact">
-  <div class="wrap contact">
-    <div>
-      <h2>Contact me</h2>
-      <p>Have a project, a role or a question? Send a message and I’ll reply by email.</p>
-      <ul class="info">
-        <li><i class="fas fa-map-marker-alt"></i> Noida, Uttar Pradesh</li>
-        <li><i class="fas fa-envelope"></i> <a href="mailto:devendrakumar34188@gmail.com">devendrakumar34188@gmail.com</a></li>
-        <li><i class="fas fa-phone"></i> <a href="tel:+918630892345">+91-8630892345</a></li>
-      </ul>
+<section class="sec" id="experience">
+  <div class="wrap">
+    <p class="eyebrow rv"><b>05</b> / Experience</p>
+    <h2 class="rv">Where I’ve worked.</h2>
+    <div class="jobs">
+      <div class="job rv"><time>25 Jun 2026 – Present</time><div><h3>Full Stack Web Developer</h3><p class="where">Greater Noida · Retail &amp; manufacturing company</p><ul><li>Developed an Inventory / Manufacturing ERP in Laravel 13: stock, purchase orders, GRN, BOM/BOQ, material planning, material issue/return and role-based permissions.</li><li>Built and maintained tibretail.com in WordPress with Elementor Pro, including a redesigned About page.</li><li>Ran a full on-page and technical SEO audit and planned which pages and posts to add, update or delete.</li></ul></div></div>
+      <div class="job rv"><time>Aug 2024 – Jun 2026</time><div><h3>Full Stack Web Developer</h3><p class="where">Noida · Digital advertising company</p><ul><li>Delivered 20+ production websites and 100+ landing pages using WordPress, PHP and Laravel with Google Ads conversion tracking and Meta Ads pixels.</li><li>Built the Angular Publisher Admin Panel from scratch with full REST API integration; independently developed the Super Admin panel with role-based access.</li><li>Created reusable Angular components, reducing frontend development time by ~30%.</li><li>Developed an Advertiser &amp; Publisher campaign/offer platform and managed SEO, Meta Ads and Google Ads campaigns.</li></ul></div></div>
+      <div class="job rv"><time>May 2024 – Jul 2024</time><div><h3>PHP Developer</h3><p class="where">Noida · IT solutions company</p><ul><li>Developed PHP/MySQL web applications with responsive Bootstrap front-ends.</li><li>Resolved bugs and improved stability across live modules.</li></ul></div></div>
+      <div class="job rv"><time>Jan 2023 – Apr 2023</time><div><h3>Web Developer (Intern)</h3><p class="where">Noida · Retail company</p><ul><li>Built and maintained eva2z.in and theplanetretail.com using PHP, WordPress and MySQL.</li><li>Developed mobile-responsive pages; contributed to bug fixes and performance optimization.</li></ul></div></div>
+      <div class="job rv"><time>Education</time><div><h3>MCA · BCA</h3><p><b>MCA</b>, K.R. Mangalam University, Gurugram · 2021 – 2023<br><b>BCA</b>, Kelvin Institute of Technology, Dehradun · 2018 – 2021</p></div></div>
     </div>
-    <form id="contactForm" action="https://formsubmit.co/devendra.planeteretail@gmail.com" method="POST">
+  </div>
+</section>
+
+<section class="sec contact-sec" id="contact">
+  <div class="wrap contact">
+    <div class="rv">
+      <p class="eyebrow"><b>06</b> / Contact</p>
+      <h2>Have a project in mind?</h2>
+      <a class="mail" href="mailto:devendrakumar34188@gmail.com">devendrakumar34188@gmail.com</a>
+      <p class="ph"><a href="tel:+918630892345">+91-8630892345</a> · Noida, Uttar Pradesh</p>
+      <div class="social"><a href="https://github.com/DevendraKumar123" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/devendra-kumar-59775a174" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></div>
+    </div>
+    <form id="contactForm" class="rv" action="https://formsubmit.co/devendra.planeteretail@gmail.com" method="POST">
       <input type="hidden" name="_captcha" value="false">
       <div id="responseMsg" role="status"></div>
       <label>Name<input type="text" name="name" required></label>
       <label>Email<input type="email" name="email" required></label>
       <label>Subject<input type="text" name="subject" required></label>
-      <label>Message<textarea name="message" rows="5" required></textarea></label>
-      <button class="btn" type="submit">Send message</button>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn" type="submit">Send message →</button>
     </form>
   </div>
 </section>
 </main>
 
-<dialog id="domains">
-  <button class="x" id="closeDomains" aria-label="Close">&times;</button>
-  <h2>All projects &amp; domains</h2>
-  <div class="domains">
-    <a href="https://tibretail.com" target="_blank" rel="noopener"><b>tibretail.com</b>Retail interior fit-out website</a>
-    <a href="https://24x7tt.com" target="_blank" rel="noopener"><b>24x7tt.com</b>Travel &amp; tourism website</a>
-    <a href="https://eva2z.in" target="_blank" rel="noopener"><b>eva2z.in</b>E-commerce platform</a>
-    <a href="https://theplanetretail.com" target="_blank" rel="noopener"><b>theplanetretail.com</b>Business &amp; retail website</a>
-    <a href="https://adsdolfin.com/" target="_blank" rel="noopener"><b>adsdolfin.com</b>Affiliate marketing platform</a>
-    <a href="https://www.adsever.in/" target="_blank" rel="noopener"><b>adsever.in</b>Advertising &amp; publisher platform</a>
-    <a href="https://offerrobo.in/" target="_blank" rel="noopener"><b>offerrobo.in</b>Offerwall &amp; campaign platform</a>
-    <a href="https://www.pantherads.mobi/" target="_blank" rel="noopener"><b>pantherads.mobi</b>Mobile advertising platform</a>
-    <a href="https://grootmobi.com/" target="_blank" rel="noopener"><b>grootmobi.com</b>Performance marketing website</a>
-    <a href="https://cost2action.com/" target="_blank" rel="noopener"><b>cost2action.com</b>CPA marketing platform</a>
-    <a href="https://news-matic.com/" target="_blank" rel="noopener"><b>news-matic.com</b>News publishing platform</a>
-    <a href="http://proffcus.com/" target="_blank" rel="noopener"><b>proffcus.com</b>Business solutions website</a>
-    <a href="https://leadworld.agency/" target="_blank" rel="noopener"><b>leadworld.agency</b>Lead generation agency</a>
-  </div>
-</dialog>
-
-<footer>
-  <div class="social">
-    <a href="https://github.com/DevendraKumar123" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/devendra-kumar-59775a174" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-    <a href="mailto:devendrakumar34188@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-  </div>
-  <span>© 2026 Devendra Kumar | Full Stack Web Developer</span>
-</footer>
+<footer><span>© 2026 Devendra Kumar · Full Stack Web Developer</span></footer>
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Devendra Kumar","url":"https://devendra-kumar1.vercel.app/","image":"https://devendra-kumar1.vercel.app/images/dev-2.jpg","jobTitle":"Full Stack Web Developer","sameAs":["https://github.com/DevendraKumar123","https://www.linkedin.com/in/devendra-kumar-59775a174"],"knowsAbout":["PHP","Laravel","Angular","WordPress","JavaScript","MySQL","REST API","ERP Development","Technical SEO"]}
